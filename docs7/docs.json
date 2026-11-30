@@ -1,0 +1,181 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "openstatus",
+  "colors": {
+    "primary": "#111111",
+    "light": "#111111",
+    "dark": "#FAFAFA"
+  },
+  "logo": "/images/logo.svg",
+  "favicon": "/images/favicon.ico",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Introduction",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": [
+              "index"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Concepts",
+        "groups": [
+          {
+            "group": "Concepts",
+            "pages": [
+              "concept/getting-started",
+              "concept/uptime-monitoring",
+              "concept/probes-and-locations",
+              "concept/private-locations",
+              "concept/status-reports-and-incidents",
+              "concept/best-practices-status-page",
+              "concept/uptime-calculation-and-values",
+              "concept/uptime-monitoring-as-code",
+              "concept/latency-vs-response-time",
+              "concept/response-logs-and-retention"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Tutorials",
+        "groups": [
+          {
+            "group": "Tutorials",
+            "pages": [
+              "tutorial/getting-started",
+              "tutorial/create-your-first-monitor",
+              "tutorial/your-first-notification",
+              "tutorial/create-your-first-status-page",
+              "tutorial/your-first-status-report",
+              "tutorial/get-started-with-openstatus-cli",
+              "tutorial/manage-status-reports-cli"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/getting-started",
+              "guides/how-to-configure-status-page",
+              "guides/how-to-create-status-page-theme",
+              "guides/how-to-import-status-page",
+              "guides/how-to-translate-status-page",
+              "guides/how-to-embed-status-page-iframe",
+              "guides/how-to-add-svg-status-badge",
+              "guides/how-to-use-react-widget",
+              "guides/how-to-monitor-mcp-server",
+              "guides/how-to-run-synthetic-test-github-action",
+              "guides/how-to-export-metrics-to-otlp-endpoint",
+              "guides/how-to-setup-slack-agent",
+              "guides/how-to-deploy-statuspage-socials-notifier",
+              "guides/how-to-connect-openstatus-to-your-agent",
+              "guides/how-to-manage-openstatus-with-terraform",
+              "guides/how-to-create-private-location",
+              "guides/how-to-deploy-probes-cloudflare-containers",
+              "guides/how-to-set-up-saml-sso",
+              "guides/self-hosting-openstatus",
+              "guides/self-host-status-page-only",
+              "guides/how-deploy-status-page-cf-pages"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SDK",
+        "groups": [
+          {
+            "group": "Node SDK",
+            "pages": [
+              "sdk/nodejs/overview",
+              "sdk/nodejs/getting-started",
+              "sdk/nodejs/authentication",
+              "sdk/nodejs/monitor-service",
+              "sdk/nodejs/status-page-service",
+              "sdk/nodejs/status-report-service",
+              "sdk/nodejs/maintenance-service",
+              "sdk/nodejs/incident-service",
+              "sdk/nodejs/notification-service",
+              "sdk/nodejs/private-location-service",
+              "sdk/nodejs/health-service",
+              "sdk/nodejs/error-handling",
+              "sdk/nodejs/typescript-tips",
+              "sdk/nodejs/reference"
+            ]
+          },
+          {
+            "group": "Other SDKs",
+            "pages": [
+              "sdk/php/overview",
+              "sdk/python/overview"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/overview",
+              "reference/api-rate-limits",
+              "reference/cli-reference",
+              "reference/mcp-server",
+              "reference/dns-monitor",
+              "reference/grpc-monitor",
+              "reference/heartbeat-monitor",
+              "reference/http-monitor",
+              "reference/icmp-monitor",
+              "reference/tcp-monitor",
+              "reference/notification",
+              "reference/incident",
+              "reference/incident-management",
+              "reference/playbooks",
+              "reference/location",
+              "reference/private-location",
+              "reference/status-page",
+              "reference/page-components",
+              "reference/status-report",
+              "reference/maintenance",
+              "reference/subscriber",
+              "reference/terraform",
+              "reference/workspace-members"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Help",
+        "groups": [
+          {
+            "group": "Help",
+            "pages": [
+              "help/support"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/openstatushq/openstatus"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/openstatushq/openstatus"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+---
+title: "Reference Overview"
+description: "Technical specifications for openstatus monitors, status pages, notifications, locations, and the CLI, MCP, and Terraform integrations."
+---
+
+This section is the source of truth for openstatus configuration. Use it to look up exact field names, types, defaults, and behaviour — not to learn how to do something. For task-oriented walkthroughs, see the [how-to guides](/guides/getting-started); for learning paths, see the [tutorials](/tutorial/getting-started).
+
+## Monitors
+
+How each monitor type runs checks and what you can configure on it.
+
+- **[HTTP monitor](/reference/http-monitor)** — URL, method, headers, body, assertions, regions.
+- **[TCP monitor](/reference/tcp-monitor)** — host:port checks for non-HTTP services.
+- **[ICMP monitor](/reference/icmp-monitor)** — ping checks for host reachability, latency, and packet loss.
+- **[gRPC monitor](/reference/grpc-monitor)** — health checks against the gRPC Health Checking Protocol.
+- **[DNS monitor](/reference/dns-monitor)** — record-type assertions for A, AAAA, CNAME, MX, NS, TXT.
+
+## Status pages
+
+Public surfaces for communicating service health.
+
+- **[Status page](/reference/status-page)** — page settings, custom domains, IP restrictions, themes, locales.
+- **[Page components](/reference/page-components)** — monitor-linked and static components, component groups, ordering.
+- **[Status report](/reference/status-report)** — incident updates and the state machine they drive.
+- **[Maintenance](/reference/maintenance)** — scheduled maintenance windows.
+- **[Subscriber](/reference/subscriber)** — email subscribers to a status page.
+
+## Alerting
+
+- **[Notification channels](/reference/notification)** — Slack, Discord, Microsoft Teams, Email, WhatsApp, Telegram, PagerDuty, OpsGenie, Google Chat, Grafana OnCall, Ntfy, and generic webhooks.
+- **[Incident](/reference/incident)** — auto-generated incident objects, trigger thresholds, and lifecycle states.
+
+## Probing infrastructure
+
+- **[Location](/reference/location)** — every public region, its provider, and the IPv4/IPv6 addresses to allowlist.
+- **[Private location](/reference/private-location)** — fields for a customer-deployed probe and the API surface that manages it.
+
+## Tooling
+
+- **[CLI](/reference/cli-reference)** — every command, subcommand, and flag in the `openstatus` CLI.
+- **[Terraform provider](/reference/terraform)** — resource and data source schemas for `openstatusHQ/openstatus`.
+- **[MCP server](/reference/mcp-server)** — tools and transport for the openstatus Model Context Protocol server.
+
+## HTTP API
+
+The HTTP API has its own dedicated documentation, generated from the OpenAPI schema:
+
+- **[API reference (current)](https://api.openstatus.dev/openapi)** — the OpenAPI document, machine-readable, always up to date with the deployed server.
+- **[API reference v1 (deprecated)](https://api.openstatus.dev/v1)** — the legacy v1 surface; kept available for existing integrations.
+- **[API rate limits](/reference/api-rate-limits)** — per-key and per-IP limits, the `429` response, and how to retry.
